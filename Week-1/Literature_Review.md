@@ -118,20 +118,25 @@ Interdisciplinary Perspectives, 32, 101516.
 https://doi.org/10.1016/j.trip.2025.101516
 
 
+
 ## Scopus Indexing Verification
 
-The selected article is reported as indexed in
-Scopus and Web of Science by the official German
-Aerospace Center (DLR) electronic library.
+The selected article has been directly verified
+in the Scopus database through Hacettepe
+University's institutional access.
 
-Verification sources:
+- Database: Scopus
+- Document ID: 105011953252
+- Publication Year: 2025
+- Document Type: Article
+- Access Type: Open Access
+- DOI: 10.1016/j.trip.2025.101516
+- Verification Date: December 7, 2026
 
-- DLR Electronic Library:
-  https://elib.dlr.de/215357/
+Direct Scopus Article Link:
+https://www.scopus.com/pages/publications/105011953252
 
-- Scopus Journal Source:
-  https://www.scopus.com/sourceid/21100943534
+Scopus Journal Source:
+https://www.scopus.com/sourceid/21100943534
 
-- OUCI Article Record:
-  https://ouci.dntb.gov.ua/en/works/4aBJpye0/
 
