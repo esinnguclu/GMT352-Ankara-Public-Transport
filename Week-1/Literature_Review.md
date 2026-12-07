@@ -116,3 +116,22 @@ SDG 11.2 using open data. Transportation Research
 Interdisciplinary Perspectives, 32, 101516.
 
 https://doi.org/10.1016/j.trip.2025.101516
+
+
+## Scopus Indexing Verification
+
+The selected article is reported as indexed in
+Scopus and Web of Science by the official German
+Aerospace Center (DLR) electronic library.
+
+Verification sources:
+
+- DLR Electronic Library:
+  https://elib.dlr.de/215357/
+
+- Scopus Journal Source:
+  https://www.scopus.com/sourceid/21100943534
+
+- OUCI Article Record:
+  https://ouci.dntb.gov.ua/en/works/4aBJpye0/
+
